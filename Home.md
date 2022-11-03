@@ -1,3 +1,5 @@
+<img width="1200" alt="STRV-Academy-Web3-1200-530-NSL-Header (1)" src="https://user-images.githubusercontent.com/9961689/199690879-25d7e783-d87d-48c0-acc3-a295fe4dd143.png">
+
 ***
 
 ## Welcome to the STRV Web3 Academy Wiki!
