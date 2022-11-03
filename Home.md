@@ -1,5 +1,3 @@
-![Web3 Academy Banner](https://drive.google.com/file/d/1SWPXZDSl4ex0nVSJR1EbFzKrEvpVnRAv/view?usp=sharing)
-
 ***
 
 ## Welcome to the STRV Web3 Academy Wiki!
