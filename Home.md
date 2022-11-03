@@ -10,7 +10,7 @@
 
 The world is consumed with web3. Is it the future? Or a fleeting trend? At STRV, we’re betting that web3 will stick around and change the digital world — and that’s why we’ve founded the STRV Web3 team. To spread our knowledge (and maybe get a new colleague or two), we’ve also decided to have our first ever Web3 Academy. So bet on web3 with us and become a Web3 Engineer!
 
-## The Goal of the STRV Academy: Backend
+## The Goal of the STRV Academy: Web3
 
 STRV’s Web3 Academy will walk you through the basics and fundamental principles of web3 development. From blockchain, smart contracts, solidity and forge to testing, deployment and integration of smart contracts to your application.
 
