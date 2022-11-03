@@ -1,4 +1,4 @@
-<img width="1200" alt="STRV-Academy-Backend" src="">
+![Web3 Academy Banner](https://drive.google.com/file/d/1SWPXZDSl4ex0nVSJR1EbFzKrEvpVnRAv/view?usp=sharing)
 
 ***
 
