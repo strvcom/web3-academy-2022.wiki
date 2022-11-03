@@ -8,7 +8,7 @@
 
 ## What's The Deal?
 
-STRV’s Backend team is the backbone of every project. It’s not only about developing the backend but about finding a solution to a problem and resolving it using the right tools. Our STRV Academy is meant for all backend engineers who want to either improve their backend skills or switch to the Node.js ecosystem from different tech stacks. Become a real problem solver!
+The world is consumed with web3. Is it the future? Or a fleeting trend? At STRV, we’re betting that web3 will stick around and change the digital world — and that’s why we’ve founded the STRV Web3 team. To spread our knowledge (and maybe get a new colleague or two), we’ve also decided to have our first ever Web3 Academy. So bet on web3 with us and become a Web3 Engineer!
 
 ## The Goal of the STRV Academy: Backend
 
