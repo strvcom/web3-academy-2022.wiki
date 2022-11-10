@@ -33,7 +33,7 @@ Throughout the six weeks, we cover fundamental aspects of web3 development, from
 
 ## Topics
 
-1. **Intro to Blockchain and SmartContract Development** - ([Pavel Polacek](https://www.linkedin.com/in/polacekpavel/) & [Kaja Nguyen](https://www.linkedin.com/in/viet-cuong-nguyen/))
+1. [**Intro to Blockchain and SmartContract Development**](https://github.com/strvcom/web3-academy-2022/wiki/Intro-to-Blockchain-and-SmartContract-Development) - ([Pavel Polacek](https://www.linkedin.com/in/polacekpavel/) & [Kaja Nguyen](https://www.linkedin.com/in/viet-cuong-nguyen/))
 2. **Solidity (Hardhat, Foundry, Testing), IDEs Setup (VS Code, Remix)** - ([Otavio Valentim](https://www.linkedin.com/in/otavio-augusto-guastamacchia-valentim-118999b6/))
 3. **ERC20 / ERC721/ ERC1155 / Live Coding Smart Contracts** - ([Petr Hejda](https://www.linkedin.com/in/phejda/)) - external speaker
 4. **Smart Contract Security & Optimizations** - ([Pavel Polacek](https://www.linkedin.com/in/polacekpavel/))
