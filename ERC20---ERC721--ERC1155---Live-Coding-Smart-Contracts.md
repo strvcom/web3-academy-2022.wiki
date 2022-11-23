@@ -3,7 +3,7 @@
 ## Materials
 
 * [Recording](https://drive.google.com/file/d/1Pbg9_r0nj9HqSonAxInXqb5y2zKtjfOE/view?usp=sharing)
-* [Slides](https://docs.google.com/presentation/d/1U6E-8NXibouvPXljESFYwvZvSxQZJ2c24zg8d8Qwk80/edit?usp=sharing)
+* [Slides](https://docs.google.com/presentation/d/1U6E-8NXibouvPXljESFYwvZvSxQZJ2c24zg8d8Qwk80/view?usp=sharing)
 * [Source codes](https://drive.google.com/file/d/1POobFjeaG1KbIRmuek7HAzAugS1ycMbt/view?usp=sharing)
 
 ## Resources
