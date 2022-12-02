@@ -3,7 +3,7 @@
 
 ## Materials
 
-* [Recording - TBD]()
+* [Recording](https://drive.google.com/file/d/1DwrONcu3sr3tJh0HnYZ7HyyGC5PQ4VBy)
 * [Slides](https://docs.google.com/presentation/d/1QByLH0ZrFxaOfsTWWrKC78_wqDdNMY6RcC2ZBoBjdp8)
 
 
