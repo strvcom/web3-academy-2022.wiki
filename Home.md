@@ -37,7 +37,7 @@ Throughout the six weeks, we cover fundamental aspects of web3 development, from
 2. [**Solidity (Hardhat, Foundry, Testing), IDEs Setup (VS Code, Remix)**](https://github.com/strvcom/web3-academy-2022/wiki/Solidity-(Hardhat,-Foundry,-Testing),-IDEs-Setup-(VS-Code,-Remix)) - ([Otavio Valentim](https://www.linkedin.com/in/otavio-augusto-guastamacchia-valentim-118999b6/))
 3. [**ERC20 / ERC721/ ERC1155 / Live Coding Smart Contracts**](https://github.com/strvcom/web3-academy-2022/wiki/ERC20---ERC721--ERC1155---Live-Coding-Smart-Contracts) - ([Petr Hejda](https://www.linkedin.com/in/phejda/)) - external speaker
 4. [**Smart Contract Security & Optimizations**](https://github.com/strvcom/web3-academy-2022/wiki/Smart-Contract-Security-&-Optimizations) - ([Pavel Polacek](https://www.linkedin.com/in/polacekpavel/))
-5. **External World - Oracles & Tools** - ([Pavel Polacek](https://www.linkedin.com/in/polacekpavel/))
+5. [**External World](https://github.com/strvcom/web3-academy-2022/wiki/External-World-And-SC) - Oracles & Tools** - ([Pavel Polacek](https://www.linkedin.com/in/polacekpavel/))
 6. **Client Integration With Smart contracts** - ([Michal Honc](https://www.linkedin.com/in/michalhonc/))
 
 ## Mentoring
