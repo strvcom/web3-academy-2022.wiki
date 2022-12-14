@@ -2,7 +2,7 @@
 
 ## Materials
 
-- [Recording]()
+- [Recording](https://drive.google.com/file/d/1OyYKB7BpglIwtbw_NlXm704L2aQ6BWKR/view)
 - [Slides](https://docs.google.com/presentation/d/1tUE3KnKvcXt2ZL91CMVCaXpzDm47gM8E/edit?usp=drive_web&ouid=104633818736867598482&rtpof=true)
 - [Codebase](https://drive.google.com/drive/folders/1C4Fybpsegui1dOVGwsIwOHLDyiDJx-nS)
 - [NFTs](https://drive.google.com/drive/folders/13h0HXM2GMsAtWsNwdrPHhbejQdpQoALs)
