@@ -3,10 +3,10 @@
 ## Materials
 
 - [Recording](https://drive.google.com/file/d/1OyYKB7BpglIwtbw_NlXm704L2aQ6BWKR/view)
-- [Slides](https://docs.google.com/presentation/d/1tUE3KnKvcXt2ZL91CMVCaXpzDm47gM8E/edit?usp=drive_web&ouid=104633818736867598482&rtpof=true)
-- [Codebase](https://drive.google.com/drive/folders/1C4Fybpsegui1dOVGwsIwOHLDyiDJx-nS)
-- [NFTs](https://drive.google.com/drive/folders/13h0HXM2GMsAtWsNwdrPHhbejQdpQoALs)
-- [NFTs metadata](https://drive.google.com/drive/folders/1NxLADuBUccL_3sd3MMTwV-ivG2mZbki2)
+- [Slides](https://docs.google.com/presentation/d/1tUE3KnKvcXt2ZL91CMVCaXpzDm47gM8E/edit?usp=share_link&ouid=104633818736867598482&rtpof=true&sd=true)
+- [Codebase](https://drive.google.com/file/d/1-_uOYLWcan4LBHGYAQyM1Vu80jj7Zvdl/view?usp=share_link)
+- [NFTs](https://drive.google.com/drive/folders/13h0HXM2GMsAtWsNwdrPHhbejQdpQoALs?usp=share_link)
+- [NFTs metadata](https://drive.google.com/drive/folders/1NxLADuBUccL_3sd3MMTwV-ivG2mZbki2?usp=share_link)
 
 ## Resources
 - [NextJS](https://nextjs.org/)
